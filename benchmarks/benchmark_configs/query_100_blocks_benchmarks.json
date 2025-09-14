@@ -1,0 +1,23 @@
+{
+  "repetitions": 1,
+  "benchmarks_to_run": [
+    "BM_QueryManager_Query100NonOverlappingBlocks",
+    "BM_QueryManager_Query100OverlappingBlocks"
+  ],
+  "template_arguments": {
+    "BM_QueryManager_Query100NonOverlappingBlocks": [
+      "BM_QueryManager_Query100NonOverlappingBlocks<bloom_filters::BASIC>",
+      "BM_QueryManager_Query100NonOverlappingBlocks<bloom_filters::BLOCKED>",
+      "BM_QueryManager_Query100NonOverlappingBlocks<bloom_filters::BLOCKED_ONE_BUCKET>"
+    ],
+    "BM_QueryManager_Query100OverlappingBlocks": [
+      "BM_QueryManager_Query100OverlappingBlocks<bloom_filters::BASIC>",
+      "BM_QueryManager_Query100OverlappingBlocks<bloom_filters::BLOCKED>",
+      "BM_QueryManager_Query100OverlappingBlocks<bloom_filters::BLOCKED_ONE_BUCKET>"
+    ]
+  },
+  "columns_to_calculate_metrics_for": {
+    "BM_QueryManager_Query100NonOverlappingBlocks": ["cpu_time"],
+    "BM_QueryManager_Query100OverlappingBlocks": ["cpu_time"]
+  }
+}

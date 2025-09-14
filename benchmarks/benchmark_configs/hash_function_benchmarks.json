@@ -1,0 +1,9 @@
+{
+  "benchmarks_to_run": ["BM_HashFunctions_HashesKey"],
+  "template_arguments": {
+    "BM_HashFunctions_HashesKey": []
+  },
+  "columns_to_calculate_metrics_for": {
+    "BM_HashFunctions_HashesKey": ["cpu_time"]
+  }
+}

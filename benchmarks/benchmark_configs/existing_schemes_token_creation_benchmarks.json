@@ -1,0 +1,17 @@
+{
+  "benchmarks_to_run": [
+    "BM_ExistingSchemesComparison_TokenCreation",
+    "BM_ExistingSchemesComparison_TokenCreationOREBlk",
+    "BM_ExistingSchemesComparison_TokenCreationORE"
+  ],
+  "template_arguments": {
+    "BM_ExistingSchemesComparison_TokenCreation": [],
+    "BM_ExistingSchemesComparison_TokenCreationOREBlk": [],
+    "BM_ExistingSchemesComparison_TokenCreationORE": []
+  },
+  "columns_to_calculate_metrics_for": {
+    "BM_ExistingSchemesComparison_TokenCreation": ["cpu_time"],
+    "BM_ExistingSchemesComparison_TokenCreationOREBlk": ["cpu_time"],
+    "BM_ExistingSchemesComparison_TokenCreationORE": ["cpu_time"]
+  }
+}

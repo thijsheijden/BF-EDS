@@ -1,0 +1,7 @@
+# Algorithm 32_byte_key 64_byte_key 128_byte_key
+SHA256 258 266 285
+Blake3 112 109 206
+AES256 429 424 513
+AES128 453 467 476
+HighwayHash 72.9 73 86.3
+Siphash 22.7 38 73.9

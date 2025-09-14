@@ -1,0 +1,12 @@
+{
+  "repetitions": 5,
+  "benchmarks_to_run": [
+    "BM_QueryManager_EncryptBloomFilter"
+  ],
+  "template_arguments": {
+    "BM_QueryManager_EncryptBloomFilter": []
+  },
+  "columns_to_calculate_metrics_for": {
+    "BM_QueryManager_EncryptBloomFilter": ["cpu_time"]
+  }
+}

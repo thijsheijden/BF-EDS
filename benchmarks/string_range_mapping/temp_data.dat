@@ -1,0 +1,304 @@
+BM_StringRangeMapping_GuaranteesAccuracy/4/2/iterations:1        21041 ns        21000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/4/4/iterations:1         1458 ns         3000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/4/6/iterations:1         1125 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/4/8/iterations:1          792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/4/10/iterations:1        1167 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/4/12/iterations:1         792 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/4/14/iterations:1        5333 ns         4000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/4/16/iterations:1        1292 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/4/18/iterations:1         959 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/4/20/iterations:1         792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/4/22/iterations:1         833 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/4/24/iterations:1         958 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/4/26/iterations:1        1125 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/28/iterations:1        2333 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/30/iterations:1        1166 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/32/iterations:1         875 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/34/iterations:1         875 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/36/iterations:1         792 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/38/iterations:1         750 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/40/iterations:1         833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/42/iterations:1         792 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/44/iterations:1         875 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/46/iterations:1         750 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/48/iterations:1         750 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/50/iterations:1         791 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/52/iterations:1         750 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/54/iterations:1         833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/56/iterations:1         750 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/58/iterations:1         750 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/60/iterations:1         791 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/62/iterations:1         750 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/4/64/iterations:1         792 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/2/iterations:1          833 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/5/4/iterations:1          708 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/5/6/iterations:1          750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/5/8/iterations:1          750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/5/10/iterations:1         792 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/5/12/iterations:1         750 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/5/14/iterations:1         708 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/5/16/iterations:1         708 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/5/18/iterations:1         750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/5/20/iterations:1         709 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/5/22/iterations:1         708 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/5/24/iterations:1         709 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/5/26/iterations:1         750 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/28/iterations:1         750 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/30/iterations:1         791 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/32/iterations:1         791 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/34/iterations:1         750 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/36/iterations:1         792 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/38/iterations:1         792 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/40/iterations:1         792 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/42/iterations:1         750 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/44/iterations:1         750 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/46/iterations:1        3083 ns         3000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/48/iterations:1        1209 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/50/iterations:1         917 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/52/iterations:1         917 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/54/iterations:1         917 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/56/iterations:1         833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/58/iterations:1         834 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/60/iterations:1         834 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/62/iterations:1         791 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/5/64/iterations:1         791 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/2/iterations:1          792 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/6/4/iterations:1          750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/6/6/iterations:1          834 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/6/8/iterations:1          792 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/6/10/iterations:1         750 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/6/12/iterations:1         708 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/6/14/iterations:1         750 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/6/16/iterations:1         791 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/6/18/iterations:1         709 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/6/20/iterations:1         750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/6/22/iterations:1         791 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/6/24/iterations:1         750 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/6/26/iterations:1         750 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/28/iterations:1         792 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/30/iterations:1         833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/32/iterations:1         750 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/34/iterations:1         792 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/36/iterations:1         750 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/38/iterations:1         833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/40/iterations:1         792 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/42/iterations:1         791 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/44/iterations:1        2667 ns         3000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/46/iterations:1        1500 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/48/iterations:1        1000 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/50/iterations:1        1041 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/52/iterations:1        1042 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/54/iterations:1         875 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/56/iterations:1         875 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/58/iterations:1        2208 ns         3000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/60/iterations:1         958 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/62/iterations:1         875 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/6/64/iterations:1         833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/2/iterations:1          917 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/7/4/iterations:1          750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/7/6/iterations:1          917 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/7/8/iterations:1          750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/7/10/iterations:1         792 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/7/12/iterations:1         792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/7/14/iterations:1         792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/7/16/iterations:1         750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/7/18/iterations:1         792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/7/20/iterations:1         834 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/7/22/iterations:1         792 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/7/24/iterations:1         750 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/7/26/iterations:1         834 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/28/iterations:1         917 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/30/iterations:1         791 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/32/iterations:1         792 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/34/iterations:1         916 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/36/iterations:1         833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/38/iterations:1         833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/40/iterations:1         750 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/42/iterations:1         792 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/44/iterations:1         834 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/46/iterations:1         792 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/48/iterations:1         792 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/50/iterations:1         834 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/52/iterations:1         833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/54/iterations:1         833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/56/iterations:1         833 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/58/iterations:1         792 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/60/iterations:1         792 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/62/iterations:1         833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/7/64/iterations:1         792 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/2/iterations:1          792 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/8/4/iterations:1          791 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/8/6/iterations:1          833 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/8/8/iterations:1          750 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/8/10/iterations:1         833 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/8/12/iterations:1         833 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/8/14/iterations:1         792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/8/16/iterations:1         792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/8/18/iterations:1         791 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/8/20/iterations:1         750 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/8/22/iterations:1         792 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/8/24/iterations:1         792 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/8/26/iterations:1         834 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/28/iterations:1         833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/30/iterations:1         833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/32/iterations:1         833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/34/iterations:1         875 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/36/iterations:1         791 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/38/iterations:1         834 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/40/iterations:1         792 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/42/iterations:1         834 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/44/iterations:1         791 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/46/iterations:1         875 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/48/iterations:1         834 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/50/iterations:1         833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/52/iterations:1         875 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/54/iterations:1         792 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/56/iterations:1         791 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/58/iterations:1         833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/60/iterations:1         791 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/62/iterations:1         833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/8/64/iterations:1         792 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/2/iterations:1          792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/9/4/iterations:1          750 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/9/6/iterations:1          833 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/9/8/iterations:1          750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/9/10/iterations:1         834 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/9/12/iterations:1         833 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/9/14/iterations:1         792 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/9/16/iterations:1         792 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/9/18/iterations:1         750 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/9/20/iterations:1         791 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/9/22/iterations:1         750 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/9/24/iterations:1         750 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/9/26/iterations:1         834 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/28/iterations:1         833 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/30/iterations:1         833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/32/iterations:1         750 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/34/iterations:1         834 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/36/iterations:1         791 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/38/iterations:1         791 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/40/iterations:1         792 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/42/iterations:1         833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/44/iterations:1         792 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/46/iterations:1         791 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/48/iterations:1         833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/50/iterations:1         791 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/52/iterations:1         875 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/54/iterations:1        1000 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/56/iterations:1         792 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/58/iterations:1         792 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/60/iterations:1         791 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/62/iterations:1         833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/9/64/iterations:1         834 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/2/iterations:1         834 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/10/4/iterations:1         750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/10/6/iterations:1         833 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/10/8/iterations:1         750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/10/10/iterations:1        792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/10/12/iterations:1        833 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/10/14/iterations:1        875 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/10/16/iterations:1        750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/10/18/iterations:1        792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/10/20/iterations:1        792 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/10/22/iterations:1        792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/10/24/iterations:1        833 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/10/26/iterations:1        875 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/28/iterations:1        875 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/30/iterations:1        875 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/32/iterations:1        833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/34/iterations:1        792 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/36/iterations:1        792 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/38/iterations:1        833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/40/iterations:1        834 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/42/iterations:1        791 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/44/iterations:1        791 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/46/iterations:1        834 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/48/iterations:1        917 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/50/iterations:1        834 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/52/iterations:1        875 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/54/iterations:1        833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/56/iterations:1        875 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/58/iterations:1        834 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/60/iterations:1        875 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/62/iterations:1        959 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/10/64/iterations:1        792 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/2/iterations:1         834 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/11/4/iterations:1         709 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/11/6/iterations:1         875 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/11/8/iterations:1         791 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/11/10/iterations:1        834 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/11/12/iterations:1        833 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/11/14/iterations:1        834 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/11/16/iterations:1        792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/11/18/iterations:1        792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/11/20/iterations:1        875 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/11/22/iterations:1        833 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/11/24/iterations:1        834 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/11/26/iterations:1        834 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/28/iterations:1        875 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/30/iterations:1        834 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/32/iterations:1        792 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/34/iterations:1        833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/36/iterations:1        833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/38/iterations:1        791 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/40/iterations:1        834 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/42/iterations:1        792 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/44/iterations:1        833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/46/iterations:1        792 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/48/iterations:1        834 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/50/iterations:1        833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/52/iterations:1        833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/54/iterations:1        875 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/11/56/iterations:1        833 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/12/2/iterations:1         791 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/12/4/iterations:1         791 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/12/6/iterations:1         875 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/12/8/iterations:1         750 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/12/10/iterations:1        875 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/12/12/iterations:1        834 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/12/14/iterations:1        833 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/12/16/iterations:1        791 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/12/18/iterations:1        833 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/12/20/iterations:1        833 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/12/22/iterations:1        792 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/12/24/iterations:1        792 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/12/26/iterations:1        833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/12/28/iterations:1        917 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/12/30/iterations:1        875 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/12/32/iterations:1        833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/12/34/iterations:1        833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/12/36/iterations:1        875 ns         2000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/12/38/iterations:1        833 ns         1000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/13/2/iterations:1         834 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/13/4/iterations:1         750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/13/6/iterations:1         875 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/13/8/iterations:1         750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/13/10/iterations:1        833 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/13/12/iterations:1        875 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/13/14/iterations:1        833 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/13/16/iterations:1        750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/13/18/iterations:1        875 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/13/20/iterations:1        791 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/13/22/iterations:1        916 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/13/24/iterations:1        875 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/13/26/iterations:1        917 ns        0.000 ns            1 guarantees_accuracy=1
+BM_StringRangeMapping_GuaranteesAccuracy/14/2/iterations:1         834 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/14/4/iterations:1         750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/14/6/iterations:1         875 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/14/8/iterations:1         750 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/14/10/iterations:1        875 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/14/12/iterations:1        875 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/14/14/iterations:1        875 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/14/16/iterations:1        791 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/14/18/iterations:1        875 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/14/20/iterations:1        875 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/14/22/iterations:1        834 ns         2000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/15/2/iterations:1         750 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/15/4/iterations:1         750 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/15/6/iterations:1         834 ns        0.000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/15/8/iterations:1         750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/15/10/iterations:1        875 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/15/12/iterations:1        875 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/15/14/iterations:1        833 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/15/16/iterations:1        750 ns         1000 ns            1
+BM_StringRangeMapping_GuaranteesAccuracy/15/18/iterations:1        875 ns         2000 ns            1

@@ -1,0 +1,17 @@
+{
+  "benchmarks_to_run": [
+    "BM_IntervalTrees_calculateCoverageSetWithIncreasingTreeSize",
+    "BM_IntervalTrees_leafNodesAtEndOfPath",
+    "BM_IntervalTrees_CalculateNodeID"
+  ],
+  "template_arguments": {
+    "BM_IntervalTrees_calculateCoverageSetWithIncreasingTreeSize": [],
+    "BM_IntervalTrees_leafNodesAtEndOfPath": [],
+    "BM_IntervalTrees_CalculateNodeID": []
+  },
+  "columns_to_calculate_metrics_for": {
+    "BM_IntervalTrees_calculateCoverageSetWithIncreasingTreeSize": ["cpu_time"],
+    "BM_IntervalTrees_leafNodesAtEndOfPath": ["cpu_time"],
+    "BM_IntervalTrees_CalculateNodeID": ["cpu_time"]
+  }
+}

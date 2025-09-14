@@ -1,0 +1,11 @@
+{
+  "benchmarks_to_run": ["BM_BFComparison_QueryOverlappingRange", "BM_BFComparison_QueryNonOverlappingRange"],
+  "template_arguments": {
+    "BM_BFComparison_QueryOverlappingRange": ["*"],
+    "BM_BFComparison_QueryNonOverlappingRange": ["*"]
+  },
+  "columns_to_calculate_metrics_for": {
+    "BM_BFComparison_QueryOverlappingRange": ["cpu_time", "f2_invocations"],
+    "BM_BFComparison_QueryNonOverlappingRange": ["cpu_time", "f2_invocations"]
+  }
+}

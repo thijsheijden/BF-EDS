@@ -1,0 +1,340 @@
+{
+  "type": "record",
+  "name": "manifest_entry",
+  "fields": [
+    {
+      "field-id": 0,
+      "name": "status",
+      "type": "int"
+    },
+    {
+      "field-id": 1,
+      "default": null,
+      "name": "snapshot_id",
+      "type": [
+        "null",
+        "long"
+      ]
+    },
+    {
+      "field-id": 3,
+      "default": null,
+      "name": "sequence_number",
+      "type": [
+        "null",
+        "long"
+      ]
+    },
+    {
+      "field-id": 4,
+      "default": null,
+      "name": "file_sequence_number",
+      "type": [
+        "null",
+        "long"
+      ]
+    },
+    {
+      "field-id": 2,
+      "name": "data_file",
+      "type": {
+        "type": "record",
+        "name": "r2",
+        "fields": [
+          {
+            "field-id": 134,
+            "doc": "Contents of the file: 0=data, 1=position deletes, 2=equality deletes",
+            "name": "content",
+            "type": "int"
+          },
+          {
+            "field-id": 100,
+            "doc": "Location URI with FS scheme",
+            "name": "file_path",
+            "type": "string"
+          },
+          {
+            "field-id": 101,
+            "doc": "File format name: avro, orc, or parquet",
+            "name": "file_format",
+            "type": "string"
+          },
+          {
+            "field-id": 102,
+            "doc": "Partition data tuple, schema based on the partition spec",
+            "name": "partition",
+            "type": {
+              "type": "record",
+              "name": "r102",
+              "fields": []
+            }
+          },
+          {
+            "field-id": 103,
+            "doc": "Number of records in the file",
+            "name": "record_count",
+            "type": "long"
+          },
+          {
+            "field-id": 104,
+            "doc": "Total file size in bytes",
+            "name": "file_size_in_bytes",
+            "type": "long"
+          },
+          {
+            "field-id": 108,
+            "default": null,
+            "doc": "Map of column id to total size on disk",
+            "name": "column_sizes",
+            "type": [
+              "null",
+              {
+                "logicalType": "map",
+                "type": "array",
+                "items": {
+                  "type": "record",
+                  "name": "k117_v118",
+                  "fields": [
+                    {
+                      "field-id": 117,
+                      "name": "key",
+                      "type": "int"
+                    },
+                    {
+                      "field-id": 118,
+                      "name": "value",
+                      "type": "long"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "field-id": 109,
+            "default": null,
+            "doc": "Map of column id to total count, including null and NaN",
+            "name": "value_counts",
+            "type": [
+              "null",
+              {
+                "logicalType": "map",
+                "type": "array",
+                "items": {
+                  "type": "record",
+                  "name": "k119_v120",
+                  "fields": [
+                    {
+                      "field-id": 119,
+                      "name": "key",
+                      "type": "int"
+                    },
+                    {
+                      "field-id": 120,
+                      "name": "value",
+                      "type": "long"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "field-id": 110,
+            "default": null,
+            "doc": "Map of column id to null value count",
+            "name": "null_value_counts",
+            "type": [
+              "null",
+              {
+                "logicalType": "map",
+                "type": "array",
+                "items": {
+                  "type": "record",
+                  "name": "k121_v122",
+                  "fields": [
+                    {
+                      "field-id": 121,
+                      "name": "key",
+                      "type": "int"
+                    },
+                    {
+                      "field-id": 122,
+                      "name": "value",
+                      "type": "long"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "field-id": 137,
+            "default": null,
+            "doc": "Map of column id to number of NaN values in the column",
+            "name": "nan_value_counts",
+            "type": [
+              "null",
+              {
+                "logicalType": "map",
+                "type": "array",
+                "items": {
+                  "type": "record",
+                  "name": "k138_v139",
+                  "fields": [
+                    {
+                      "field-id": 138,
+                      "name": "key",
+                      "type": "int"
+                    },
+                    {
+                      "field-id": 139,
+                      "name": "value",
+                      "type": "long"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "field-id": 125,
+            "default": null,
+            "doc": "Map of column id to lower bound",
+            "name": "lower_bounds",
+            "type": [
+              "null",
+              {
+                "logicalType": "map",
+                "type": "array",
+                "items": {
+                  "type": "record",
+                  "name": "k126_v127",
+                  "fields": [
+                    {
+                      "field-id": 126,
+                      "name": "key",
+                      "type": "int"
+                    },
+                    {
+                      "field-id": 127,
+                      "name": "value",
+                      "type": "bytes"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "field-id": 128,
+            "default": null,
+            "doc": "Map of column id to upper bound",
+            "name": "upper_bounds",
+            "type": [
+              "null",
+              {
+                "logicalType": "map",
+                "type": "array",
+                "items": {
+                  "type": "record",
+                  "name": "k129_v130",
+                  "fields": [
+                    {
+                      "field-id": 129,
+                      "name": "key",
+                      "type": "int"
+                    },
+                    {
+                      "field-id": 130,
+                      "name": "value",
+                      "type": "bytes"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "bloom_filters",
+            "type": [
+              "null",
+              {
+                "type": "array",
+                "items": {
+                  "type": "record",
+                  "name": "k144_v145",
+                  "fields": [
+                    {
+                      "name": "key",
+                      "type": "int",
+                      "field-id": 144
+                    },
+                    {
+                      "name": "value",
+                      "type": "bytes",
+                      "field-id": 145,
+                      "doc": "The bloom filter bit sets"
+                    }
+                  ]
+                },
+                "logicalType": "map"
+              }
+            ],
+            "doc": "Map of column id to bloom filter",
+            "default": null,
+            "field-id": 141
+          },
+          {
+            "field-id": 131,
+            "default": null,
+            "doc": "Encryption key metadata blob",
+            "name": "key_metadata",
+            "type": [
+              "null",
+              "bytes"
+            ]
+          },
+          {
+            "field-id": 132,
+            "default": null,
+            "doc": "Splittable offsets",
+            "name": "split_offsets",
+            "type": [
+              "null",
+              {
+                "element-id": 133,
+                "type": "array",
+                "items": "long"
+              }
+            ]
+          },
+          {
+            "field-id": 135,
+            "default": null,
+            "doc": "Equality comparison field IDs",
+            "name": "equality_ids",
+            "type": [
+              "null",
+              {
+                "element-id": 136,
+                "type": "array",
+                "items": "int"
+              }
+            ]
+          },
+          {
+            "field-id": 140,
+            "default": null,
+            "doc": "Sort order ID",
+            "name": "sort_order_id",
+            "type": [
+              "null",
+              "int"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
